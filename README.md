@@ -29,7 +29,7 @@ php artisan migrate
 
 ## Features
 
-- Full user CRUD with create, edit, show, reset password, and destroy flows.
+- Full user CRUD with create, edit, show, set password on creation, reset password, and destroy flows.
 - Session inspection and forced session termination endpoints.
 - API token create/store/index/destroy endpoints.
 - Table bootstrap, data, and export endpoints.

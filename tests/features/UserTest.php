@@ -7,7 +7,7 @@ use Illuminate\Support\Facades\App;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Notification;
 use Illuminate\Support\Str;
-use LaravelEnso\Core\Notifications\ResetPassword;
+use LaravelEnso\Core\Notifications\SetPassword;
 use LaravelEnso\Forms\TestTraits\DestroyForm;
 use LaravelEnso\Forms\TestTraits\EditForm;
 use LaravelEnso\Permissions\Models\Permission;
@@ -66,7 +66,7 @@ class UserTest extends TestCase
                 'param' => ['user' => $user->id],
             ]);
 
-        Notification::assertSentTo($user, ResetPassword::class);
+        Notification::assertSentTo($user, SetPassword::class);
     }
 
     #[Test]

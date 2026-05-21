@@ -33,7 +33,7 @@
     "require": {
         "laravel-enso/avatars": "^4.5",
         "laravel-enso/companies": "^4.6",
-        "laravel-enso/core": "^12.0",
+        "laravel-enso/core": "^12.2.18",
         "laravel-enso/dynamic-methods": "^4.0",
         "laravel-enso/files": "^5.7",
         "laravel-enso/forms": "^5.0",

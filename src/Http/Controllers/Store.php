@@ -18,7 +18,7 @@ class Store extends Controller
         $this->authorize('handle', $user);
 
         $user->save();
-        $user->sendResetPasswordEmail();
+        $user->sendSetPasswordEmail();
 
         return [
             'message' => __('The user was successfully created'),
