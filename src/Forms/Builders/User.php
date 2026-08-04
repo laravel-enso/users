@@ -40,7 +40,7 @@ class User
 
         return $this->form->value('password', null)
             ->append('personId', $user->person_id)
-            ->actions(['back', 'show', 'update'])
+            ->actions(['back', 'show', 'destroy', 'update'])
             ->edit($user);
     }
 
