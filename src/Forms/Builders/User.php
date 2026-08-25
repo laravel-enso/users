@@ -4,6 +4,7 @@ namespace LaravelEnso\Users\Forms\Builders;
 
 use Illuminate\Support\Facades\Auth;
 use LaravelEnso\Forms\Services\Form;
+use LaravelEnso\People\Models\Person;
 use LaravelEnso\Users\Models\User as Model;
 
 class User
@@ -19,7 +20,7 @@ class User
         $this->form = new Form($this->templatePath());
     }
 
-    public function create($person)
+    public function create(Person $person)
     {
         $this->common($person);
 
@@ -44,7 +45,7 @@ class User
             ->edit($user);
     }
 
-    protected function common($person)
+    protected function common(Person $person)
     {
         $this->form->value('name', $person->name)
             ->value('appellative', $person->appellative)
