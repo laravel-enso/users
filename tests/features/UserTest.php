@@ -7,6 +7,7 @@ use Illuminate\Support\Facades\App;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Notification;
 use Illuminate\Support\Str;
+use LaravelEnso\Core\Notifications\SetPassword;
 use LaravelEnso\Forms\TestTraits\DestroyForm;
 use LaravelEnso\Forms\TestTraits\EditForm;
 use LaravelEnso\Permissions\Models\Permission;
@@ -65,7 +66,9 @@ class UserTest extends TestCase
                 'param' => ['user' => $user->id],
             ]);
 
-        Notification::assertCount(1);
+        $notification = App::make(SetPassword::class, ['token' => '']);
+
+        Notification::assertSentTo($user, $notification::class);
     }
 
     #[Test]
