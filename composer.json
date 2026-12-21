@@ -40,7 +40,7 @@
         "laravel-enso/helpers": "^4.0",
         "laravel-enso/people": "^4.7",
         "laravel-enso/rememberable": "^4.0",
-        "laravel-enso/roles": "^5.6",
+        "laravel-enso/roles": "^5.7",
         "laravel-enso/select": "^5.0",
         "laravel-enso/tables": "^5.0",
         "laravel-enso/user-groups": "^2.5"

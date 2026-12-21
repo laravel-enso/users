@@ -27,6 +27,8 @@ Run the migrations:
 php artisan migrate
 ```
 
+Version 2.9 requires `laravel-enso/roles:^5.7`. On an existing installation, run `php artisan enso:upgrade` to populate `roles.is_active` before handling user requests.
+
 ## Features
 
 - Full user CRUD with create, edit, show, set password on creation, reset password, and destroy flows.
@@ -37,6 +39,16 @@ php artisan migrate
 - Sanctum integration through `HasApiTokens`.
 
 ## Usage
+
+### Role validation
+
+The administration endpoints require an active role when creating a user, changing a user's role, or reactivating a user. This also applies when creating an inactive account. Invalid assignments return HTTP 422 with an error on `role_id`.
+
+An inactive user may keep an inactive role while other details change. To reactivate the user, activate the role first or select an active role in the same request.
+
+The edit form includes the `destroy` action. Existing deletion restrictions still apply.
+
+### Routes and model
 
 Main user routes:
 
