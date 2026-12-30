@@ -36,7 +36,7 @@
         "laravel-enso/core": "^12.2.18",
         "laravel-enso/dynamic-methods": "^4.0",
         "laravel-enso/files": "^5.7",
-        "laravel-enso/forms": "^5.0",
+        "laravel-enso/forms": "^10.0.1",
         "laravel-enso/helpers": "^4.0",
         "laravel-enso/people": "^4.7",
         "laravel-enso/rememberable": "^4.0",
